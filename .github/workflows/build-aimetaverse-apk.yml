@@ -1,0 +1,96 @@
+name: Build AiMetaverse APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "AiMetaverse-APK/**"
+      - ".github/workflows/build-aimetaverse-apk.yml"
+  pull_request:
+    paths:
+      - "AiMetaverse-APK/**"
+  workflow_dispatch:
+    inputs:
+      tarball_path:
+        description: "Optional path to AiMetaverse-APK .tar.gz relative to repo root (leave blank to build from repo)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Extract tarball if provided
+        id: extract
+        run: |
+          TARBALL="${{ inputs.tarball_path }}"
+          if [ -n "$TARBALL" ]; then
+            test -f "$TARBALL"
+            rm -rf AiMetaverse-APK
+            tar -xzf "$TARBALL"
+            echo "source=tarball" >> "$GITHUB_OUTPUT"
+          else
+            echo "source=repo" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify routes.json and zero-leak guard
+        run: |
+          PROJECT_DIR="$GITHUB_WORKSPACE/AiMetaverse-APK"
+          ROUTES="$PROJECT_DIR/app/src/main/assets/routes.json"
+          test -f "$ROUTES"
+
+          python3 - "$ROUTES" <<'EOF'
+          import json, pathlib, re, sys
+          p = pathlib.Path(sys.argv[1])
+          raw = p.read_text(encoding="utf-8")
+          data = json.loads(raw)
+          leaks = re.findall(r"(?:127\.0\.0\.1|localhost):11434|http://faceprintpay\.github\.io", raw)
+          assert len(data) == 50, f"Expected 50 routes, got {len(data)}"
+          assert not leaks, f"Found leaks in routes.json: {leaks}"
+          print(f"Verified {len(data)} scrubbed routes")
+          EOF
+
+          grep -rnE "http://faceprintpay\.github\.io" "$PROJECT_DIR" && exit 1 || true
+          grep -rnE "(127\.0\.0\.1|localhost):11434" "$PROJECT_DIR" \
+            | grep -vE "MainActivity\.kt:(150|151):" && exit 1 || true
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+
+      - name: Ensure Gradle wrapper exists
+        run: |
+          cd "$GITHUB_WORKSPACE/AiMetaverse-APK"
+          if [ ! -x ./gradlew ]; then
+            gradle wrapper --gradle-version 8.11.1 --distribution-type bin
+            chmod +x ./gradlew
+          fi
+
+      - name: Assemble release APK
+        run: |
+          cd "$GITHUB_WORKSPACE/AiMetaverse-APK"
+          ./gradlew --no-daemon assembleRelease
+
+      - name: Upload release APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: AiMetaverse-APK-2ae6ea4-release
+          path: AiMetaverse-APK/app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
