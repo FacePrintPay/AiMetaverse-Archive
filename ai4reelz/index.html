@@ -121,7 +121,7 @@
       if (!val) return;
       let reply = "[local-queue] ai4reelz: " + val;
       try {
-        const res = await fetch("http://127.0.0.1:11434/api/generate", {
+        const res = await fetch("", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ model: "qwen2.5-coder:3b", prompt: val, stream: false })
@@ -137,5 +137,10 @@
       render();
     });
   </script>
+
+<!-- archive-alias:ai4reelz -->
+<div hidden data-archive-aliases="AI">
+  <a href="https://faceprintpay.github.io/AI/" data-archive-alias="AI">https://faceprintpay.github.io/AI/</a>
+</div>
 </body>
 </html>

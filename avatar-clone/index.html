@@ -121,7 +121,7 @@
       if (!val) return;
       let reply = "[local-queue] avatar-clone: " + val;
       try {
-        const res = await fetch("http://127.0.0.1:11434/api/generate", {
+        const res = await fetch("", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ model: "qwen2.5-coder:3b", prompt: val, stream: false })
