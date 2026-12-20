@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Avatar Clone — Ai Metaverse</title>
+  <style>
+    :root {
+      --bg: #0d1117; --panel: #161b22; --border: #30363d;
+      --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, sans-serif; }
+    header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 12px 16px; background: var(--panel); border-bottom: 1px solid var(--border); }
+    header a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .layout { display: grid; grid-template-columns: 220px 1fr; gap: 16px; max-width: 1280px; margin: 0 auto; padding: 16px; }
+    nav { display: flex; flex-direction: column; gap: 2px; max-height: 78vh; overflow: auto; background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 8px; }
+    nav a { color: var(--muted); text-decoration: none; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+    nav a.active, nav a:hover { color: var(--text); background: var(--bg); }
+    main { display: grid; gap: 16px; }
+    section { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+    h1 { margin: 0 0 6px; font-size: 20px; }
+    h2 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 4px 0; word-break: break-all; }
+    a { color: var(--accent); }
+    .muted { color: var(--muted); }
+    form { display: flex; gap: 8px; margin-top: 10px; }
+    input { flex: 1; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; }
+    button { background: var(--accent); color: var(--bg); border: 0; border-radius: 6px; padding: 8px 14px; font-weight: 600; cursor: pointer; }
+    pre { background: #010409; border: 1px solid var(--border); border-radius: 6px; padding: 10px; max-height: 220px; overflow: auto; white-space: pre-wrap; font-size: 12px; }
+    @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } nav { max-height: 180px; flex-direction: row; flex-wrap: wrap; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">Ai Metaverse Hub</a>
+    <span class="muted">/avatar-clone</span>
+    <a href="../all_deployed_urls.txt" style="margin-left:auto">All 442 URLs</a>
+  </header>
+  <div class="layout">
+    <nav><a href="../agent-live/">agent-live</a>
+<a href="../ai-labs/">ai-labs</a>
+<a href="../ai4reelz/">ai4reelz</a>
+<a href="../aiedu/">aiedu</a>
+<a href="../apikonnect/">apikonnect</a>
+<a href="../app-builder/">app-builder</a>
+<a href="../avatar-clone/" class="active">avatar-clone</a>
+<a href="../bitbucks/">bitbucks</a>
+<a href="../commz/">commz</a>
+<a href="../contact/">contact</a>
+<a href="../creator-toolkit/">creator-toolkit</a>
+<a href="../crm/">crm</a>
+<a href="../dev-repo/">dev-repo</a>
+<a href="../deva-devops/">deva-devops</a>
+<a href="../devzone/">devzone</a>
+<a href="../education/">education</a>
+<a href="../enterprise/">enterprise</a>
+<a href="../faceforge/">faceforge</a>
+<a href="../friends/">friends</a>
+<a href="../gadgets/">gadgets</a>
+<a href="../learn-earn/">learn-earn</a>
+<a href="../mars/">mars</a>
+<a href="../metabox/">metabox</a>
+<a href="../my-avatar/">my-avatar</a>
+<a href="../news/">news</a>
+<a href="../privacy/">privacy</a>
+<a href="../prompter/">prompter</a>
+<a href="../real-estate/">real-estate</a>
+<a href="../records/">records</a>
+<a href="../shop/">shop</a>
+<a href="../signin/">signin</a>
+<a href="../signup/">signup</a>
+<a href="../store-builder/">store-builder</a>
+<a href="../telemarketers/">telemarketers</a>
+<a href="../terms/">terms</a>
+<a href="../tools/">tools</a>
+<a href="../twin-studio/">twin-studio</a>
+<a href="../voice-studio/">voice-studio</a>
+<a href="../vr-hub/">vr-hub</a>
+<a href="../web-studio/">web-studio</a>
+<a href="../why-ai/">why-ai</a>
+<a href="../world-directory/">world-directory</a>
+<a href="../worlds/">worlds</a></nav>
+    <main>
+      <section>
+        <h1>Avatar Clone</h1>
+        <p class="muted">Hydrated module entrypoint with inventory matches, build references, and local Ollama queue fallback.</p>
+        <form id="run-form">
+          <input id="prompt-input" placeholder="Run prompt or note for Avatar Clone..." />
+          <button type="submit">Execute</button>
+        </form>
+        <pre id="log-output">Ready.</pre>
+      </section>
+      <section>
+        <h2>Matched Deployed URLs (0)</h2>
+        <ul><li class="muted">No direct slug match in all_deployed_urls.txt; see root inventory.</li></ul>
+      </section>
+      <section>
+        <h2>Build File References</h2>
+        <ul><li><code>routes.js: ES = [   &quot;overview&quot;, &quot;why-ai&quot;, &quot;enterprise&quot;, &quot;tools&quot;, &quot;ai-labs&quot;, &quot;education&quot;, &quot;aiedu&quot;,   &quot;avatar-clone&quot;, &quot;twin-studio&quot;, &quot;voice-studio&quot;, &quot;my-avatar&quot;, &quot;agent-live&quot;,   &quot;metabox&quot;, &quot;prompter&quot;, &quot;wor</code></li><li><code>CONTEXT.md: overview) `overview`, `why-ai`, `enterprise`, `tools`, `ai-labs`, `education`, `aiedu`, `avatar-clone`, `twin-studio`, `voice-studio`, `my-avatar`, `agent-live`, `metabox`, `prompter`, `world</code></li><li><code>CONTEXT.md: overview) `overview`, `why-ai`, `enterprise`, `tools`, `ai-labs`, `education`, `aiedu`, `avatar-clone`, `twin-studio`, `voice-studio`, `my-avatar`, `agent-live`, `metabox`, `prompter`, `world</code></li></ul>
+      </section>
+    </main>
+  </div>
+  <script>
+    const key = "aimv:avatar-clone:log";
+    const out = document.getElementById("log-output");
+    const form = document.getElementById("run-form");
+    const input = document.getElementById("prompt-input");
+    const load = () => {
+      try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch { return []; }
+    };
+    const render = () => {
+      const entries = load();
+      if (entries.length) out.textContent = entries.join("\n---\n");
+    };
+    render();
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const val = input.value.trim();
+      if (!val) return;
+      let reply = "[local-queue] avatar-clone: " + val;
+      try {
+        const res = await fetch("http://127.0.0.1:11434/api/generate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ model: "qwen2.5-coder:3b", prompt: val, stream: false })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          reply = data.response || reply;
+        }
+      } catch {}
+      const next = [...load().slice(-19), "> " + val + "\n" + reply];
+      localStorage.setItem(key, JSON.stringify(next));
+      input.value = "";
+      render();
+    });
+  </script>
+</body>
+</html>
