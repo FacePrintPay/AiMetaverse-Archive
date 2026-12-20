@@ -260,7 +260,7 @@
     ]
   },
   "runtime": {
-    "ollamaEndpoint": "http://127.0.0.1:11434/api/generate",
+    "ollamaEndpoint": null,
     "model": "qwen2.5-coder:3b",
     "storageKeyPrefix": "aimv:",
     "maxLogEntriesPerRoute": 20

@@ -30,5 +30,5 @@
 
 ## Execution & Fallback Contract
 1. **Routing:** Hash routes (`#/deva-devops`) in the SPA; flat `*/index.html` + `404.html` resolver in the static archive.
-2. **Inference:** Attempt `POST http://127.0.0.1:11434/api/generate` (`qwen2.5-coder:3b`, `stream: false`).
+2. **Inference:** Attempt `POST [local-ollama-disabled]` (`qwen2.5-coder:3b`, `stream: false`).
 3. **Persistence:** On error or offline state, queue locally and persist the last 20 entries per route in `localStorage` (`aimv:logs` in SPA, `aimv:<slug>:log` in static subpages).
