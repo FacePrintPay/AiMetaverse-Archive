@@ -83,6 +83,46 @@ jobs:
             chmod +x ./gradlew
           fi
 
+      - name: Ensure launcher mipmap icons exist
+        run: |
+          python3 - "$GITHUB_WORKSPACE/AiMetaverse-APK/app/src/main/res" <<'PY'
+          import struct, sys, zlib
+          from pathlib import Path
+
+          res_root = Path(sys.argv[1])
+          sizes = {
+              "mipmap-mdpi": 48,
+              "mipmap-hdpi": 72,
+              "mipmap-xhdpi": 96,
+              "mipmap-xxhdpi": 144,
+              "mipmap-xxxhdpi": 192,
+          }
+
+          def make_png(size: int, rgba=(13, 17, 23, 255)) -> bytes:
+              def chunk(tag: bytes, data: bytes) -> bytes:
+                  crc = zlib.crc32(tag + data) & 0xFFFFFFFF
+                  return struct.pack("!I", len(data)) + tag + data + struct.pack("!I", crc)
+              row = bytes([0] + list(rgba) * size)
+              raw = row * size
+              ihdr = struct.pack("!IIBBBBB", size, size, 8, 6, 0, 0, 0)
+              return (
+                  b"\x89PNG\r\n\x1a\n"
+                  + chunk(b"IHDR", ihdr)
+                  + chunk(b"IDAT", zlib.compress(raw, level=9))
+                  + chunk(b"IEND", b"")
+              )
+
+          for folder, px in sizes.items():
+              d = res_root / folder
+              d.mkdir(parents=True, exist_ok=True)
+              png = make_png(px)
+              for name in ("ic_launcher.png", "ic_launcher_round.png"):
+                  p = d / name
+                  if not p.exists():
+                      p.write_bytes(png)
+          print("Ensured mipmap launcher icons across mdpi..xxxhdpi")
+          PY
+
       - name: Assemble release APK
         run: |
           cd "$GITHUB_WORKSPACE/AiMetaverse-APK"
