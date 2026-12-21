@@ -1,0 +1,661 @@
+{
+  "total_subpages": 50,
+  "mapped_count": 50,
+  "unmapped_count": 0,
+  "mapped_url_present_in_html": 50,
+  "mapped_url_missing_from_html": 0,
+  "pages_with_local_endpoint": 0,
+  "unmapped_slugs": [],
+  "routes": {
+    "agent-live": {
+      "repo": ".agent-engine",
+      "match_type": "repo",
+      "expected_urls": [
+        ".agent-engine"
+      ],
+      "found_expected_urls": [
+        ".agent-engine"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 25
+    },
+    "agentik": {
+      "repo": "https://constellation25.github.io/agentik/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/agentik/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/agentik/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "ai-labs": {
+      "repo": "AI",
+      "match_type": "repo",
+      "expected_urls": [
+        "AI"
+      ],
+      "found_expected_urls": [
+        "AI"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "ai4reelz": {
+      "repo": "AI",
+      "match_type": "repo",
+      "expected_urls": [
+        "AI"
+      ],
+      "found_expected_urls": [
+        "AI"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "aiedu": {
+      "repo": "AI",
+      "match_type": "repo",
+      "expected_urls": [
+        "AI"
+      ],
+      "found_expected_urls": [
+        "AI"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "apikonnect": {
+      "repo": "https://constellation25.github.io/apikonnect/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/apikonnect/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/apikonnect/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "app-builder": {
+      "repo": "app-directory",
+      "match_type": "repo",
+      "expected_urls": [
+        "app-directory"
+      ],
+      "found_expected_urls": [
+        "app-directory"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 4
+    },
+    "avatar-clone": {
+      "repo": "https://constellation25.github.io/avatar-clone/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/avatar-clone/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/avatar-clone/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "bitbucks": {
+      "repo": "https://constellation25.github.io/bitbucks/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/bitbucks/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/bitbucks/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "commz": {
+      "repo": "https://constellation25.github.io/commz/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/commz/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/commz/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "contact": {
+      "repo": "https://constellation25.github.io/contact/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/contact/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/contact/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "creator-toolkit": {
+      "repo": "https://constellation25.github.io/creator-toolkit/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/creator-toolkit/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/creator-toolkit/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "crm": {
+      "repo": "https://constellation25.github.io/crm/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/crm/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/crm/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "dev-repo": {
+      "repo": "RepoDepot-Stargate",
+      "match_type": "repo",
+      "expected_urls": [
+        "RepoDepot-Stargate"
+      ],
+      "found_expected_urls": [
+        "RepoDepot-Stargate"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 17
+    },
+    "deva-devops": {
+      "repo": "DeVa-DevOps",
+      "match_type": "repo",
+      "expected_urls": [
+        "DeVa-DevOps"
+      ],
+      "found_expected_urls": [
+        "DeVa-DevOps"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "devzone": {
+      "repo": "https://constellation25.github.io/devzone/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/devzone/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/devzone/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "education": {
+      "repo": "https://constellation25.github.io/education/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/education/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/education/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "enterprise": {
+      "repo": "nextjs-enterprise-boilerplate",
+      "match_type": "repo",
+      "expected_urls": [
+        "nextjs-enterprise-boilerplate"
+      ],
+      "found_expected_urls": [
+        "nextjs-enterprise-boilerplate"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "faceforge": {
+      "repo": "https://constellation25.github.io/faceforge/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/faceforge/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/faceforge/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "faceprintpay": {
+      "repo": "https://github.com/FacePrintPay",
+      "match_type": "repo",
+      "expected_urls": [
+        "https://github.com/FacePrintPay"
+      ],
+      "found_expected_urls": [
+        "https://github.com/FacePrintPay"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "friends": {
+      "repo": "https://constellation25.github.io/friends/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/friends/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/friends/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "gadgets": {
+      "repo": "https://constellation25.github.io/gadgets/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/gadgets/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/gadgets/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "learn-earn": {
+      "repo": "https://constellation25.github.io/learn-earn/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/learn-earn/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/learn-earn/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "link2": {
+      "repo": "https://constellation25.github.io/link2/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/link2/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/link2/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "mars": {
+      "repo": "mars-agent",
+      "match_type": "repo",
+      "expected_urls": [
+        "mars-agent"
+      ],
+      "found_expected_urls": [
+        "mars-agent"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "metabox": {
+      "repo": "https://constellation25.github.io/metabox/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/metabox/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/metabox/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "my-avatar": {
+      "repo": "https://constellation25.github.io/my-avatar/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/my-avatar/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/my-avatar/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "news": {
+      "repo": "https://constellation25.github.io/news/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/news/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/news/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "pathos": {
+      "repo": "https://constellation25.github.io/pathos/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/pathos/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/pathos/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "privacy": {
+      "repo": "https://constellation25.github.io/privacy/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/privacy/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/privacy/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "prompter": {
+      "repo": "https://constellation25.github.io/prompter/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/prompter/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/prompter/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "real-estate": {
+      "repo": "https://constellation25.github.io/real-estate/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/real-estate/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/real-estate/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "records": {
+      "repo": "https://constellation25.github.io/records/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/records/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/records/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "repodepo": {
+      "repo": "https://constellation25.github.io/repodepo/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/repodepo/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/repodepo/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "shop": {
+      "repo": "https://constellation25.github.io/shop/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/shop/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/shop/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "signin": {
+      "repo": "https://constellation25.github.io/signin/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/signin/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/signin/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "signup": {
+      "repo": "https://constellation25.github.io/signup/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/signup/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/signup/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "store-builder": {
+      "repo": "https://constellation25.github.io/store-builder/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/store-builder/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/store-builder/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "telemarketers": {
+      "repo": "https://faceprintpay.github.io/AiMetaverse-Archive/voice-studio/",
+      "match_type": "repo",
+      "expected_urls": [
+        "https://faceprintpay.github.io/AiMetaverse-Archive/voice-studio/"
+      ],
+      "found_expected_urls": [
+        "https://faceprintpay.github.io/AiMetaverse-Archive/voice-studio/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "terms": {
+      "repo": "https://constellation25.github.io/terms/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/terms/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/terms/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "tools": {
+      "repo": "https://constellation25.github.io/tools/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/tools/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/tools/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "total-recall": {
+      "repo": "https://constellation25.github.io/total-recall/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/total-recall/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/total-recall/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "twin-studio": {
+      "repo": "https://constellation25.github.io/twin-studio/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/twin-studio/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/twin-studio/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "videocourts": {
+      "repo": "https://constellation25.github.io/videocourts/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/videocourts/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/videocourts/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "voice-studio": {
+      "repo": "empathic-voice-interface-starter",
+      "match_type": "repo",
+      "expected_urls": [
+        "empathic-voice-interface-starter"
+      ],
+      "found_expected_urls": [
+        "empathic-voice-interface-starter"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "vr-hub": {
+      "repo": "aimetaverse-cloud-hub",
+      "match_type": "repo",
+      "expected_urls": [
+        "aimetaverse-cloud-hub"
+      ],
+      "found_expected_urls": [
+        "aimetaverse-cloud-hub"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 16
+    },
+    "web-studio": {
+      "repo": "ai-web-extensions",
+      "match_type": "repo",
+      "expected_urls": [
+        "ai-web-extensions"
+      ],
+      "found_expected_urls": [
+        "ai-web-extensions"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "why-ai": {
+      "repo": "AI",
+      "match_type": "repo",
+      "expected_urls": [
+        "AI"
+      ],
+      "found_expected_urls": [
+        "AI"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    },
+    "world-directory": {
+      "repo": "app-directory",
+      "match_type": "repo",
+      "expected_urls": [
+        "app-directory"
+      ],
+      "found_expected_urls": [
+        "app-directory"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 2
+    },
+    "worlds": {
+      "repo": "https://constellation25.github.io/worlds/",
+      "match_type": "alias",
+      "expected_urls": [
+        "https://constellation25.github.io/worlds/"
+      ],
+      "found_expected_urls": [
+        "https://constellation25.github.io/worlds/"
+      ],
+      "missing_expected_urls": [],
+      "local_endpoints": [],
+      "inline_url_count": 1
+    }
+  }
+}

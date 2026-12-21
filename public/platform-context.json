@@ -1,0 +1,268 @@
+{
+  "platform": {
+    "name": "Ai Metaverse / DeVa-DevOps",
+    "base": "./",
+    "version": "1.0.0"
+  },
+  "theme": {
+    "bg": "#0d1117",
+    "panel": "#161b22",
+    "border": "#30363d",
+    "text": "#e6edf3",
+    "muted": "#8b949e",
+    "accent": "#58a6ff"
+  },
+  "routes": [
+    {
+      "slug": "agent-live",
+      "title": "Agent Live",
+      "path": "./agent-live/"
+    },
+    {
+      "slug": "ai-labs",
+      "title": "Ai Labs",
+      "path": "./ai-labs/"
+    },
+    {
+      "slug": "ai4reelz",
+      "title": "Ai4Reelz",
+      "path": "./ai4reelz/"
+    },
+    {
+      "slug": "aiedu",
+      "title": "Aiedu",
+      "path": "./aiedu/"
+    },
+    {
+      "slug": "apikonnect",
+      "title": "Apikonnect",
+      "path": "./apikonnect/"
+    },
+    {
+      "slug": "app-builder",
+      "title": "App Builder",
+      "path": "./app-builder/"
+    },
+    {
+      "slug": "avatar-clone",
+      "title": "Avatar Clone",
+      "path": "./avatar-clone/"
+    },
+    {
+      "slug": "bitbucks",
+      "title": "Bitbucks",
+      "path": "./bitbucks/"
+    },
+    {
+      "slug": "commz",
+      "title": "Commz",
+      "path": "./commz/"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "path": "./contact/"
+    },
+    {
+      "slug": "creator-toolkit",
+      "title": "Creator Toolkit",
+      "path": "./creator-toolkit/"
+    },
+    {
+      "slug": "crm",
+      "title": "Crm",
+      "path": "./crm/"
+    },
+    {
+      "slug": "dev-repo",
+      "title": "Dev Repo",
+      "path": "./dev-repo/"
+    },
+    {
+      "slug": "deva-devops",
+      "title": "Deva Devops",
+      "path": "./deva-devops/"
+    },
+    {
+      "slug": "devzone",
+      "title": "Devzone",
+      "path": "./devzone/"
+    },
+    {
+      "slug": "education",
+      "title": "Education",
+      "path": "./education/"
+    },
+    {
+      "slug": "enterprise",
+      "title": "Enterprise",
+      "path": "./enterprise/"
+    },
+    {
+      "slug": "faceforge",
+      "title": "Faceforge",
+      "path": "./faceforge/"
+    },
+    {
+      "slug": "friends",
+      "title": "Friends",
+      "path": "./friends/"
+    },
+    {
+      "slug": "gadgets",
+      "title": "Gadgets",
+      "path": "./gadgets/"
+    },
+    {
+      "slug": "learn-earn",
+      "title": "Learn Earn",
+      "path": "./learn-earn/"
+    },
+    {
+      "slug": "mars",
+      "title": "Mars",
+      "path": "./mars/"
+    },
+    {
+      "slug": "metabox",
+      "title": "Metabox",
+      "path": "./metabox/"
+    },
+    {
+      "slug": "my-avatar",
+      "title": "My Avatar",
+      "path": "./my-avatar/"
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "path": "./news/"
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy",
+      "path": "./privacy/"
+    },
+    {
+      "slug": "prompter",
+      "title": "Prompter",
+      "path": "./prompter/"
+    },
+    {
+      "slug": "real-estate",
+      "title": "Real Estate",
+      "path": "./real-estate/"
+    },
+    {
+      "slug": "records",
+      "title": "Records",
+      "path": "./records/"
+    },
+    {
+      "slug": "shop",
+      "title": "Shop",
+      "path": "./shop/"
+    },
+    {
+      "slug": "signin",
+      "title": "Signin",
+      "path": "./signin/"
+    },
+    {
+      "slug": "signup",
+      "title": "Signup",
+      "path": "./signup/"
+    },
+    {
+      "slug": "store-builder",
+      "title": "Store Builder",
+      "path": "./store-builder/"
+    },
+    {
+      "slug": "telemarketers",
+      "title": "Telemarketers",
+      "path": "./telemarketers/"
+    },
+    {
+      "slug": "terms",
+      "title": "Terms",
+      "path": "./terms/"
+    },
+    {
+      "slug": "tools",
+      "title": "Tools",
+      "path": "./tools/"
+    },
+    {
+      "slug": "twin-studio",
+      "title": "Twin Studio",
+      "path": "./twin-studio/"
+    },
+    {
+      "slug": "voice-studio",
+      "title": "Voice Studio",
+      "path": "./voice-studio/"
+    },
+    {
+      "slug": "vr-hub",
+      "title": "Vr Hub",
+      "path": "./vr-hub/"
+    },
+    {
+      "slug": "web-studio",
+      "title": "Web Studio",
+      "path": "./web-studio/"
+    },
+    {
+      "slug": "why-ai",
+      "title": "Why Ai",
+      "path": "./why-ai/"
+    },
+    {
+      "slug": "world-directory",
+      "title": "World Directory",
+      "path": "./world-directory/"
+    },
+    {
+      "slug": "worlds",
+      "title": "Worlds",
+      "path": "./worlds/"
+    }
+  ],
+  "inventory": {
+    "sourceFile": "all_deployed_urls.txt",
+    "totalUrls": 442,
+    "hosts": [
+      {
+        "host": "faceprintpay.github.io",
+        "count": 286
+      },
+      {
+        "host": "constellation25.github.io",
+        "count": 140
+      },
+      {
+        "host": "kre8tive-space.github.io",
+        "count": 8
+      },
+      {
+        "host": "thekre8tive.github.io",
+        "count": 4
+      },
+      {
+        "host": "kre8tive-konceptz.github.io",
+        "count": 2
+      },
+      {
+        "host": "videocourts.github.io",
+        "count": 2
+      }
+    ]
+  },
+  "runtime": {
+    "ollamaEndpoint": "http://127.0.0.1:11434/api/generate",
+    "model": "qwen2.5-coder:3b",
+    "storageKeyPrefix": "aimv:",
+    "maxLogEntriesPerRoute": 20
+  }
+}
