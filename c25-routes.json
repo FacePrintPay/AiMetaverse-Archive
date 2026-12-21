@@ -1,0 +1,79 @@
+{
+  "auth": {
+    "signup": "/signup/",
+    "signin": "/signin/",
+    "trial": "/trial/"
+  },
+  "avatar_and_twin": {
+    "clone_self": "/clone/",
+    "voice_lipsync": "/voice-lipsync/",
+    "twin_studio": "/twin-studio/",
+    "my_avatar": "/my-avatar/",
+    "agent_live": "/agent-live/",
+    "prompter": "/prompter/"
+  },
+  "ai_and_media": {
+    "metabox": "/metabox/",
+    "ai_labs": "/ai-labs/",
+    "craiyon": "/ai-labs/craiyon/",
+    "ai4reelz": "/ai4reelz/",
+    "faceforge": "/faceforge/",
+    "ai_records": "/ai-records/",
+    "web_studio": "/web-studio/",
+    "app_builder": "/app-builder/"
+  },
+  "worlds_and_xr": {
+    "worlds": "/worlds/",
+    "world_directory": "/world-directory/",
+    "meta_port": "/meta-port/",
+    "vr_cardboard": "/vr-cardboard/",
+    "explore_mars": "/explore-mars/",
+    "real_estate": "/real-estate/",
+    "creator_toolkit": "/creator-toolkit/"
+  },
+  "commerce_and_social": {
+    "friends": "/friends/",
+    "shopping": "/shopping/",
+    "store_builder": "/store-builder/",
+    "gifts_gadgets": "/gifts-gadgets/",
+    "mybuyo": "/mybuyo/",
+    "bitbucks": "/bitbucks/",
+    "learn_earn": "/learn-earn/"
+  },
+  "enterprise_and_dev": {
+    "why_ai": "/why-ai/",
+    "enterprise": "/enterprise/",
+    "agentik_crm": "/agentik-crm/",
+    "commz_telemarketers": "/commz/",
+    "ai_education": "/ai-education/",
+    "aiedu": "/aiedu/",
+    "dev_repo": "/dev-repo/",
+    "apikonnect": "/apikonnect/",
+    "devzone": "/devzone/",
+    "tools_directory": "/tools/",
+    "news": "/news/",
+    "contact": "/contact/",
+    "privacy": "/privacy/",
+    "terms": "/terms/"
+  },
+  "ecosystem_and_aliases": {
+    "agentik": "/agentik/",
+    "avatar_clone": "/avatar-clone/",
+    "crm": "/crm/",
+    "deva_devops": "/deva-devops/",
+    "education": "/education/",
+    "faceprintpay": "/faceprintpay/",
+    "gadgets": "/gadgets/",
+    "link2": "/link2/",
+    "mars": "/mars/",
+    "pathos": "/pathos/",
+    "records": "/records/",
+    "repodepo": "/repodepo/",
+    "shop": "/shop/",
+    "telemarketers": "/telemarketers/",
+    "total_recall": "/total-recall/",
+    "videocourts": "/videocourts/",
+    "voice_studio": "/voice-studio/",
+    "vr_hub": "/vr-hub/"
+  }
+}
