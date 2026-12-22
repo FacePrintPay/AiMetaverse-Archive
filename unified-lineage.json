@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-21T20:28:51.123273",
+  "obsidian_vault_notes": 5,
+  "github_sync_repos": 290,
+  "live_archive_routes": 63,
+  "total_recall_rag_chunks": 26223,
+  "total_recall_rag_sha256": "3de43c98db371cfec0223114cf615a280ccfceb7a3369f74e1994d9348059097",
+  "sample_obsidian": [
+    {
+      "file": "Cosmic_Sovereign_Hub_Notes.md",
+      "bytes": 293
+    },
+    {
+      "file": "README.md",
+      "bytes": 342
+    },
+    {
+      "file": "Vercel Deployments.md",
+      "bytes": 235
+    },
+    {
+      "file": "cosmic-thread-20251228/README.md",
+      "bytes": 641
+    },
+    {
+      "file": "cosmic-thread-20251228/thread_transcript.md",
+      "bytes": 527
+    }
+  ],
+  "sample_repos": [
+    {
+      "repo": ".c25",
+      "file_count": 1
+    },
+    {
+      "repo": "1111",
+      "file_count": 1
+    },
+    {
+      "repo": "2026-03-20_19.48",
+      "file_count": 1
+    },
+    {
+      "repo": "2026-03-29_15.49",
+      "file_count": 1
+    },
+    {
+      "repo": "22971520-65a0-4178-8759-4d187cbe12b0",
+      "file_count": 1
+    },
+    {
+      "repo": "7db57be9-902b-443b-9d9d-e73f93d2dbc6",
+      "file_count": 1
+    },
+    {
+      "repo": "AI",
+      "file_count": 3
+    },
+    {
+      "repo": "ALL-FILES",
+      "file_count": 1
+    },
+    {
+      "repo": "Agentik",
+      "file_count": 3
+    },
+    {
+      "repo": "AiKre8tive-",
+      "file_count": 1
+    },
+    {
+      "repo": "AiKre8tive-Investor-Assets",
+      "file_count": 1
+    },
+    {
+      "repo": "AiKre8tive-ProofStack",
+      "file_count": 3
+    },
+    {
+      "repo": "AiKre8tive-Sovereign",
+      "file_count": 1
+    },
+    {
+      "repo": "AiKre8tive-Sovereign-GTP-",
+      "file_count": 3
+    },
+    {
+      "repo": "AiKre8tive-Stargate",
+      "file_count": 7
+    },
+    {
+      "repo": "AiKre8tive.us",
+      "file_count": 1
+    },
+    {
+      "repo": "AiKre8tive_Sovereign_Genesis",
+      "file_count": 1
+    },
+    {
+      "repo": "AiMeta",
+      "file_count": 2
+    },
+    {
+      "repo": "AiMetaverse",
+      "file_count": 1
+    },
+    {
+      "repo": "AiMetaverse-Orgin",
+      "file_count": 1
+    },
+    {
+      "repo": "Apollo-11",
+      "file_count": 74
+    },
+    {
+      "repo": "C25-mono",
+      "file_count": 2
+    },
+    {
+      "repo": "CodeAssist",
+      "file_count": 11
+    },
+    {
+      "repo": "CyGeL-White-",
+      "file_count": 5
+    },
+    {
+      "repo": "CygNusMaster-",
+      "file_count": 3
+    },
+    {
+      "repo": "DeVa-DevOps",
+      "file_count": 3
+    },
+    {
+      "repo": "FacePrintPay",
+      "file_count": 15
+    },
+    {
+      "repo": "Kre8tive-Konceptz",
+      "file_count": 1
+    },
+    {
+      "repo": "LEGYC",
+      "file_count": 1
+    },
+    {
+      "repo": "MatrixOS",
+      "file_count": 4
+    },
+    {
+      "repo": "NLP2Code",
+      "file_count": 1
+    },
+    {
+      "repo": "NightSkyEngine",
+      "file_count": 6
+    },
+    {
+      "repo": "NoteTal",
+      "file_count": 1
+    },
+    {
+      "repo": "OneBasher",
+      "file_count": 1
+    },
+    {
+      "repo": "Orange",
+      "file_count": 4
+    },
+    {
+      "repo": "PaTHos-Ai-",
+      "file_count": 1
+    },
+    {
+      "repo": "PaTHos-OS",
+      "file_count": 1
+    },
+    {
+      "repo": "PaThosAi",
+      "file_count": 2
+    },
+    {
+      "repo": "PlanetaryAgents",
+      "file_count": 4
+    },
+    {
+      "repo": "PoRTaLed-",
+      "file_count": 1
+    },
+    {
+      "repo": "Push2Repo",
+      "file_count": 1
+    },
+    {
+      "repo": "Remote-Evidence-Collector",
+      "file_count": 1
+    },
+    {
+      "repo": "RepoDepot-Stargate",
+      "file_count": 11
+    },
+    {
+      "repo": "Sovereign",
+      "file_count": 9
+    },
+    {
+      "repo": "SovereignGTP",
+      "file_count": 1
+    },
+    {
+      "repo": "Sovvey",
+      "file_count": 1
+    },
+    {
+      "repo": "THAT",
+      "file_count": 1
+    },
+    {
+      "repo": "Termux-Packages",
+      "file_count": 3
+    },
+    {
+      "repo": "TheKre8tive",
+      "file_count": 1
+    },
+    {
+      "repo": "VeRseD_Ai",
+      "file_count": 5
+    }
+  ],
+  "routes": [
+    "agent-live",
+    "agentik",
+    "agentik-crm",
+    "ai-education",
+    "ai-labs",
+    "ai-records",
+    "ai4reelz",
+    "aiedu",
+    "apikonnect",
+    "app-builder",
+    "avatar-clone",
+    "bitbucks",
+    "clone",
+    "commz",
+    "contact",
+    "creator-toolkit",
+    "crm",
+    "dev-repo",
+    "deva-devops",
+    "devzone",
+    "education",
+    "enterprise",
+    "explore-mars",
+    "faceforge",
+    "faceprintpay",
+    "friends",
+    "gadgets",
+    "gifts-gadgets",
+    "learn-earn",
+    "link2",
+    "mars",
+    "meta-port",
+    "metabox",
+    "my-avatar",
+    "mybuyo",
+    "news",
+    "pathos",
+    "privacy",
+    "prompter",
+    "real-estate",
+    "records",
+    "repodepo",
+    "shop",
+    "shopping",
+    "signin",
+    "signup",
+    "snapshots",
+    "store-builder",
+    "telemarketers",
+    "terms",
+    "tools",
+    "total-recall",
+    "trial",
+    "twin-studio",
+    "videocourts",
+    "voice-lipsync",
+    "voice-studio",
+    "vr-cardboard",
+    "vr-hub",
+    "web-studio",
+    "why-ai",
+    "world-directory",
+    "worlds"
+  ]
+}
