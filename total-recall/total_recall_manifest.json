@@ -1,7 +1,7 @@
 {
   "system": "AiMetaverse Total Recall Build & RAG Bundle",
   "core_repos": {},
-  "local_artifacts_count": 37,
+  "local_artifacts_count": 38,
   "local_artifacts": [
     {
       "path": "find_all_urls.sh",
@@ -60,8 +60,8 @@
     },
     {
       "path": "AiMetaverse-Archive/total-recall/total_recall_bundle.tar.gz",
-      "bytes": 26604,
-      "sha256": "143a9f0f61ff21e183618542abe292643ad04d2b1197c6364be2afdd8ed9115d"
+      "bytes": 28461,
+      "sha256": "0c712907f23f174fb223fec135ed675ba93c84d95de20ff91afc061ad793347e"
     },
     {
       "path": "AiMetaverse-Archive/total-recall/index.html",
@@ -71,12 +71,17 @@
     {
       "path": "AiMetaverse-Archive/total-recall/SHA256SUMS.txt",
       "bytes": 93,
-      "sha256": "3964a976f159fe35484020424b1fbcd8d8e1711f18cb8500918ecbe4551f5362"
+      "sha256": "ae7d1dcd074d7b861f7c8831d63cdce54b819a968e926a212d00a000daf33c3c"
     },
     {
       "path": "AiMetaverse-Archive/total-recall/total_recall_manifest.json",
-      "bytes": 6116,
-      "sha256": "59ea8714390dee1157d72fd7a4b1118430bf327de06fcbcace2d7241a6b45a70"
+      "bytes": 6685,
+      "sha256": "3fc6d25fe4b822ec6d74b433286dc64b757332e225c44706f55f6f4a4878f60c"
+    },
+    {
+      "path": "AiMetaverse-Archive/.github/workflows/total-recall-build.yml",
+      "bytes": 885,
+      "sha256": "a6872694aa09cefd24cda1f861d9e5cdd41a0a87bed203d0e3a5458ec806a10c"
     },
     {
       "path": ".config/constellation25/routes.json",
@@ -190,5 +195,5 @@
     }
   ],
   "rag_chunks_count": 29,
-  "rag_sha256": "7e3023d634e18f2789824c390c687dd0609fbe7f09cade577dafcbcb0d0dbe47"
+  "rag_sha256": "0aeb74a7b16a8fa4505da1abb940d387508cefa181d9a781f2a63c867d0b82b8"
 }
