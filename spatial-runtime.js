@@ -67,8 +67,12 @@
     return { text: `[AiMetaverse /${mod} Result]\nPrompt: ${prompt}\n${badge}`, html: "" };
   }
 
-  const main = document.querySelector("main");
-  if (!main) return;
+  let main = document.querySelector("main");
+  if (!main) {
+    main = document.createElement("main");
+    main.style.cssText = "max-width:960px;margin:16px auto;padding:16px;font-family:system-ui;";
+    document.body.appendChild(main);
+  }
 
   const box = document.createElement("section");
   box.innerHTML = `
