@@ -1,0 +1,30 @@
+name: Total Recall Multi-Repo Build & RAG Sync
+
+on:
+  push:
+    branches: [gh-pages, main]
+  workflow_dispatch:
+
+jobs:
+  verify-and-orchestrate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout AiMetaverse-Archive
+        uses: actions/checkout@v4
+
+      - name: Verify Total Recall Bundle SHA256 Integrity
+        run: |
+          cd total-recall
+          sha256sum -c SHA256SUMS.txt
+          tar -xzf total_recall_bundle.tar.gz
+          ls -lh total_recall_rag.jsonl total_recall_manifest.json
+
+      - name: Audit Routes & RAG Manifest
+        run: |
+          python3 - << 'PY'
+          import json
+          m = json.load(open("total-recall/total_recall_manifest.json"))
+          print("Core repos indexed:", list(m["core_repos"].keys()))
+          print("RAG chunks verified:", m["rag_chunks_count"])
+          print("RAG SHA256:", m["rag_sha256"])
+          PY
