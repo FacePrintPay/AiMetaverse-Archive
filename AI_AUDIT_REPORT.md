@@ -1,5 +1,5 @@
-# AI Audit & Build Status (2026-12-25T09:14:05.981222+00:00)
-- **Model:** `qwen2.5-coder:3b`
-- **Notes:** Clean build.
+# AI Audit Status (2026-12-25T09:17:39.690029+00:00)
+- **Model:** `offline-linter`
+- **Notes:** Local syntax & config clean.
 - **Auto-Applied Fixes:** None
-- **Remaining Errors:** 0
+- **Errors:** 0
