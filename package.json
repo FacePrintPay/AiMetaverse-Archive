@@ -1,0 +1,7 @@
+{
+  "name": "@faceprintpay/aimetaverse-archive",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Auto-packaged Termux project: AiMetaverse-Archive",
+  "files": ["**/*"]
+}
